@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Özlem Nur Dinç</title>
+  <meta name="claude:search" content="Bilgisayar mühendisliği öğrencisi için tek sayfalık, statik kişisel portfolyo sitesi. Üst barda hızlı menü (⌘K) komut penceresi, açık/koyu mod ve TR/EN dil geçişi var. Portre fotoğraflı giriş, rozet şeridi, proje kartları, eğitim ve beceriler, fotoğraf günlüğü ve iletişim bölümleri içerir. Beyaz zemin, ince kenarlıklar ve tek sakin mavi vurgu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    try { const t = localStorage.getItem('tema'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+
+  <header class="topbar" id="topbar">
+    <div class="wrap bar">
+      <div class="bar-left">
+        <a href="#anasayfa" class="brand">ÖND</a>
+        <span class="online"><i></i>online</span>
+        <button class="cmdk-btn" id="cmdkBtn" type="button">
+          <span data-i18n="quick">Hızlı Menü</span> <kbd>⌘K</kbd>
+        </button>
+      </div>
+
+      <nav class="bar-nav" id="barNav">
+        <a href="#anasayfa" data-i18n="nav_home">Ana Sayfa</a>
+        <a href="#projeler" data-i18n="nav_projects">Projeler</a>
+        <a href="#hakkimda" data-i18n="nav_about">CV / Hakkımda</a>
+        <a href="#iletisim" data-i18n="nav_contact">İletişim</a>
+      </nav>
+
+      <div class="bar-right">
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Koyu / açık mod">
+          <svg class="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+        </button>
+        <div class="lang" role="group" aria-label="Dil">
+          <button type="button" data-lang="tr" class="on">TR</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap hero" id="anasayfa">
+      <div class="hero-text">
+        <p class="label" data-i18n="hero_label">Bilgisayar Mühendisliği · 2. Sınıf</p>
+        <h1><span data-i18n="hero_hi">Merhaba, ben</span><br><span class="name">Özlem Nur Dinç.</span></h1>
+        <p class="uni">Bilecik Şeyh Edebali Üniversitesi</p>
+        <p class="intro" data-i18n="hero_intro">Web ve donanım projeleri geliştiriyor, siber güvenlik alanında kendimi geliştiriyorum. Projelerimde yapay zekâyı etkin şekilde kullanıyorum.</p>
+        <div class="buttons">
+          <a class="btn primary" href="dosyalar/ozlem-nur-dinc-cv.pdf" download data-i18n="btn_cv">CV İndir</a>
+          <a class="btn" href="https://github.com/ozlemnurdnc" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/ozlem-nur-dinc/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="#iletisim" data-i18n="btn_contact">İletişim</a>
+        </div>
+      </div>
+      <div class="photo portrait">
+        <img src="resimler/portre.jpg" alt="Özlem Nur Dinç" onerror="this.remove()">
+        <span>resimler/portre.jpg</span>
+      </div>
+    </section>
+
+    <section class="now">
+      <div class="wrap now-in">
+        <h2 data-i18n="now_title">Şu An Neler Yapıyorum?</h2>
+        <ul class="badges">
+          <li><b>3.50</b> GPA</li>
+          <li>Siber Vatan</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap section" id="projeler">
+      <h2 class="title" data-i18n="projects_title">Projelerim</h2>
+      <div class="cards">
+        <article class="card">
+          <p class="kind" data-i18n="p1_kind">Yapay Zekâ</p>
+          <h3>DersAI</h3>
+          <p data-i18n="p1_text">Tahta ya da defter fotoğrafını çektiğinde içindeki metni, matematik ifadelerini ve görselleri ayrı ayrı algılayıp düzenli ders notlarına dönüştüren bir proje. 3 kişilik ekipte veri etiketleme ve veri tarafında görev aldım.</p>
+          <ul class="tags"><li data-i18n="t_label">Veri Etiketleme</li><li data-i18n="t_img">Görüntü İşleme</li></ul>
+        </article>
+        <article class="card">
+          <p class="kind">Web / PWA</p>
+          <h3>Yeşil Vatan</h3>
+          <p data-i18n="p2_text">Ağaçlandırma çalışmalarını takip etmeye ve tehlike altındaki orman alanlarını bildirmeye yarayan bir platform. Kendi bireysel projem; bu projeyle İSTİKLAL'26 yarışmasında 3.'lük elde ettim.</p>
+          <ul class="tags"><li>JavaScript</li><li>Firebase</li><li>Leaflet</li><li>PWA</li></ul>
+          <a class="card-link" href="https://github.com/ozlemnurdnc/yesil-vatan" target="_blank" rel="noopener" data-i18n="see_github">GitHub'da incele →</a>
+        </article>
+        <article class="card">
+          <p class="kind">Arduino / Linux</p>
+          <h3 data-i18n="p3_title">Donanım &amp; Ağ</h3>
+          <p data-i18n="p3_text">Sensör ve servo motorlu prototipler; Linux sunucu kurulumu ve ağ yapılandırma pratikleri.</p>
+          <ul class="tags"><li>Arduino</li><li>Linux</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="alt" id="hakkimda">
+      <div class="wrap section">
+        <h2 class="title" data-i18n="about_title">Hakkımda &amp; Deneyim</h2>
+        <div class="two">
+          <div class="box">
+            <h3 data-i18n="edu_title">Eğitim &amp; Programlar</h3>
+            <ul class="timeline">
+              <li>
+                <strong>Bilecik Şeyh Edebali Üniversitesi</strong>
+                <span data-i18n="edu1">Bilgisayar Mühendisliği · 2. sınıf · 3.50 GPA</span>
+              </li>
+              <li>
+                <strong>Siber Vatan</strong>
+                <span data-i18n="edu2">Siber güvenlik eğitim programı</span>
+              </li>
+              <li>
+                <strong>BTK Akademi</strong>
+                <span data-i18n="edu3">Üretken Yapay Zekâ eğitimi</span>
+              </li>
+            </ul>
+          </div>
+          <div class="box">
+            <h3 data-i18n="skills_title">Teknik Beceriler</h3>
+            <ul class="skills">
+              <li>C/C++</li><li>HTML/CSS</li><li>JavaScript</li>
+              <li>Firebase</li><li>Supabase</li><li>Roboflow</li>
+              <li>Linux</li><li>Git</li><li>Arduino</li>
+              <li>Java</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="iletisim">
+      <div class="wrap section contact">
+        <h2 class="title" data-i18n="contact_title">İletişim</h2>
+        <p data-i18n="contact_text">Staj, proje ya da sadece merhaba demek için yazabilirsin.</p>
+        <a class="mail" href="mailto:ozlemnurdinc80@gmail.com">ozlemnurdinc80@gmail.com</a>
+        <div class="buttons">
+          <a class="btn" href="https://github.com/ozlemnurdnc" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/ozlem-nur-dinc/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <span>© 2026 Özlem Nur Dinç</span>
+    <a href="#anasayfa" data-i18n="to_top">Yukarı çık ↑</a>
+  </footer>
+
+  <div class="cmdk" id="cmdk" hidden>
+    <div class="cmdk-box" role="dialog" aria-modal="true" aria-label="Hızlı Menü">
+      <input id="cmdkInput" type="text" autocomplete="off" placeholder="Ara veya komut yaz…">
+      <ul id="cmdkList"></ul>
+      <p class="cmdk-hint"><kbd>↑</kbd><kbd>↓</kbd> <span data-i18n="hint_move">gezin</span> · <kbd>Enter</kbd> <span data-i18n="hint_pick">seç</span> · <kbd>Esc</kbd> <span data-i18n="hint_close">kapat</span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
